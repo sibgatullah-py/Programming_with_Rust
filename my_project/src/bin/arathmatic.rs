@@ -13,4 +13,4 @@ fn main(){
     println!("Multiplication: {}",multi);
     println!("Deviation: {}",div);
     println!("Remaining: {}",rem);
-}
+} 
