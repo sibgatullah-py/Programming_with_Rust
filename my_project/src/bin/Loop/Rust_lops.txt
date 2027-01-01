@@ -1,0 +1,4 @@
+Rust has three types of loops 
+1. Loop => loop is the simplest of Rust. It will run forever unless someone tells it to stop.
+2. While => while loop
+3. For => for loop
